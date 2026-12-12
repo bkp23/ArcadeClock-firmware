@@ -4,9 +4,9 @@ A arcade-style clock with a Bambu printer status display.
 
 ## Updating an Existing Installation
 
-### Automatic update via unit
+### Automatic update via device
 
-This is the ideal path for units that have a working button and WiFi connection.
+This is the ideal path for devices that have a working button and WiFi connection.
 
 1. Unplug the USB cable from your ArcadeClock, then plug it back in
 2. When the display shows **WiFi Connected**, hold the button until the boot menu appears.
